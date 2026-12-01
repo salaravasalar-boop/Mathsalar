@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090e19"><meta name="description" content="درس‌های تعاملی ریاضی هفتم، هشتم و نهم با آزمایشگاه و مدل آموزشی 5E">
+<title>آزمایشگاه ریاضی | ریاضی را کشف کن</title>
+  <script type="module" crossorigin src="./assets/index-DIcSu79J.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BNVdjhDt.css">
+</head>
+<body>
+<header class="top"><div class="wrap headrow">
+<a class="brand" href="#top" aria-label="آزمایشگاه ریاضی، خانه"><span class="brandmark" aria-hidden="true">∑</span><span>آزمایشگاه ریاضی<small dir="ltr">MATH LAB / EXPEDITION</small></span></a>
+<nav aria-label="منوی اصلی"><a href="#top" class="home-link">خانه</a><a href="#expedition">سفر سه‌بعدی</a><a href="#curriculum">نقشهٔ درس‌ها</a><a href="#method">روش 5E</a></nav>
+<a class="head-cta" id="headLab" href="#lesson">ورود به آزمایشگاه <span aria-hidden="true">↖</span></a>
+</div></header>
+<div id="worldBackdrop" class="world-backdrop" aria-hidden="true"><div class="world-canvas" id="worldCanvas"></div><div class="world-grid"></div><div class="world-reticule"></div></div>
+<main id="top">
+<section id="journey" class="journey" aria-label="سفر سه‌بعدی هندسه">
+<div class="hero">
+<div class="wrap hero-inner">
+<div class="hero-copy"><div class="kicker"><i></i> یادگیری تعاملی ریاضی <span class="hair"></span> هفتم تا نهم</div>
+<h1>ریاضی را<br><span>کشف کن.</span></h1>
+<p>از دروازهٔ هندسه وارد شو. در ۲۶ ایستگاه، از دل اعداد، شکل‌ها و نمودارها بگذر و هر فصل را در آزمایشگاه امتحان کن.</p>
+<div class="actions"><a href="#expedition" class="primary">شروع سفر سه‌بعدی <span aria-hidden="true">←</span></a><a href="#curriculum" class="secondary">انتخاب پایه <span aria-hidden="true">↖</span></a><a href="#lesson" id="heroLab" class="hero-text-link">امتحان آزمایشگاه <span aria-hidden="true">↖</span></a></div>
+</div>
+<div class="scene" id="scene" aria-hidden="true">
+<div class="fallback-orb"><div></div><div></div><div></div><b>◇</b></div>
+<canvas id="heroCanvas"></canvas>
+<div class="scene-tag" dir="ltr"><i></i> LIVE GEOMETRY <b>01</b></div>
+<span class="cross cross-a">+</span><span class="cross cross-b">+</span>
+<span class="coor" dir="ltr">X  /  Y  /  Z</span>
+<div class="axis-key" dir="ltr"><span>◌</span> ICOSAHEDRON <b>20 FACES</b></div>
+</div>
+</div>
+<div class="wrap hero-base"><a href="#expedition" class="scroll-cue"><span class="scroll-icon" aria-hidden="true">↓</span><span>اسکرول کن؛ مسیر به دو جهت باز است<small id="beat">نمای بیرونی</small></span></a><div class="meter" aria-hidden="true"><span>01</span><div><b id="scrubBar"></b></div><span>03</span></div><span class="chapter-code" dir="ltr">00 / THE GEOMETRY GATE</span></div>
+</div></section>
+<section id="expedition" class="expedition" aria-label="سفر سه‌بعدی در ۲۶ فصل">
+<div id="expHud" class="exp-hud"><div class="wrap exp-hud-inner">
+<div class="exp-heading"><strong>مسیر ماجراجویی</strong><b id="expCount" dir="ltr">۱ / ۲۶</b></div>
+<div class="warp" aria-label="پرش به پایه"><a data-warp="7" href="#station-1">هفتم</a><a data-warp="8" href="#station-10">هشتم</a><a data-warp="9" href="#station-19">نهم</a></div>
+<div class="exp-controls"><label class="room-select"><span class="visually-hidden">پرش به فصل</span><select id="roomSelect" aria-label="پرش به فصل"></select></label>
+<a id="roomPrev" href="#station-1" aria-label="ایستگاه قبلی" title="ایستگاه قبلی">↑</a><a id="roomNext" href="#station-2" aria-label="ایستگاه بعدی" title="ایستگاه بعدی">↓</a></div>
+</div><div class="exp-line" aria-hidden="true"><b id="expProgress"></b></div></div>
+<div id="stations"></div>
+</section>
+<section class="curriculum wrap" id="curriculum">
+<div class="section-top"><div><div class="kicker"><i></i> مسیر یادگیری</div><h2>از پایهٔ خودت شروع کن</h2><p>پایه‌ات را انتخاب کن و مستقیم به فصل یا درس موردنظرت برو.</p></div><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="جست‌وجوی فصل یا درس" aria-label="جست‌وجوی فصل یا درس"></label></div>
+<div class="display-peek atlas-peek" aria-hidden="true"><div id="atlasVisual" class="inset-mount"></div><div class="peek-label"><span dir="ltr">03 / THE ATLAS</span><b>نقشهٔ سه پایه</b></div><div class="peek-index" dir="ltr">07 / 08 / 09</div></div>
+<div class="grades" id="grades" aria-label="پایه‌ها"></div>
+<div class="curr-heading"><h3 id="gradeTitle"></h3><span id="gradeMeta" aria-live="polite"></span></div>
+<div id="chapters" class="chapters"></div>
+<section id="lesson" class="lesson" aria-label="درس و آزمایشگاه"></section>
+</section>
+<section id="method" class="method"><div class="wrap"><div class="kicker"><i></i> روش تدریس</div><h2>پنج مرحله، از سؤال تا پاسخ</h2><p>هر درس، از یک سؤال شروع می‌شود. قبل از خواندن قاعده، حدس بزن و آن را در آزمایشگاه امتحان کن.</p><div class="display-peek method-peek" aria-hidden="true"><div id="methodVisual" class="inset-mount"></div><div class="peek-label"><span dir="ltr">5E / FIVE STEPS</span><b>پنج مرحلهٔ یادگیری</b></div></div><div id="methodSteps" class="method-steps"></div><a href="#lesson" class="secondary">بازگشت به درس <span aria-hidden="true">↑</span></a></div></section>
+</main>
+<footer class="wrap footer"><span>آزمایشگاه ریاضی · متوسطهٔ اول</span><div><a target="_blank" rel="noopener" href="https://iphysic.ir/seventh-grade-math-lesson-chapters/">فهرست هفتم</a><a target="_blank" rel="noopener" href="https://iranarze.ir/blog/wp-content/uploads/2025/02/riyazi-8.pdf">کتاب هشتم</a><a target="_blank" rel="noopener" href="https://www.daneshchi.ir/riazi-9/">فهرست نهم</a><a target="_blank" rel="noopener" href="https://bscs.org/wp-content/uploads/2022/01/bscs_5e_full_report-1.pdf">مدل 5E</a></div></footer>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  const DEFAULT_LINE_HEIGHT = 16;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  const PICK_CAPABILITIES = ["pick"];
+  const PICK_CHAIN_LENGTH = 4;
+  const PICK_MAX_TEXT_CHARS = 120;
+  const PICK_MAX_HTML_CHARS = 300;
+
+  function truncate(value, maxChars) {
+    return value.length > maxChars ? value.slice(0, maxChars - 1) + "…" : value;
+  }
+
+  function isPickableElement(element) {
+    return (
+      element instanceof Element &&
+      element !== document.documentElement &&
+      element !== document.body
+    );
+  }
+
+  function resolvePickTarget(x, y) {
+    if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+    const element = document.elementFromPoint(x, y);
+    return isPickableElement(element) ? element.closest("svg") || element : null;
+  }
+
+  function pickLabel(element) {
+    if (element.id) return element.localName + "#" + element.id;
+    return [element.localName].concat(Array.from(element.classList).slice(0, 2)).join(".");
+  }
+
+  // Only attributes that help find the element in source. data-* values and URL
+  // query strings or fragments can carry tokens.
+  const PICK_ATTRIBUTES = new Set([
+    "id",
+    "class",
+    "name",
+    "type",
+    "role",
+    "alt",
+    "aria-label",
+    "href",
+    "src",
+  ]);
+
+  function pickAttributeValue(attribute) {
+    return attribute.name === "href" || attribute.name === "src"
+      ? attribute.value.split(/[?#]/)[0]
+      : attribute.value;
+  }
+
+  function describePickElement(element) {
+    const chain = [];
+    for (
+      let current = element;
+      isPickableElement(current) && chain.length < PICK_CHAIN_LENGTH;
+      current = current.parentElement
+    ) {
+      chain.unshift(current);
+    }
+    const attributes = Array.from(element.attributes)
+      .filter((attribute) => PICK_ATTRIBUTES.has(attribute.name))
+      .map((attribute) => ` ${attribute.name}="${pickAttributeValue(attribute).replace(/"/g, "&quot;")}"`)
+      .join("");
+    const text = (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim();
+    return {
+      chain: chain.map(pickLabel),
+      html: truncate(`<${element.localName}${attributes}>`, PICK_MAX_HTML_CHARS),
+      text: text ? truncate(text, PICK_MAX_TEXT_CHARS) : undefined,
+    };
+  }
+
+  // Hover asks once per frame, and innerText on a large section forces layout,
+  // so only the rect is re-read while the pointer stays on the same element.
+  // Clicks ask for fresh details since the page may have changed the element.
+  let lastPick = null;
+
+  function describePickTarget(element, fresh) {
+    if (fresh || lastPick?.element !== element) {
+      lastPick = { element, details: describePickElement(element) };
+    }
+    const rect = element.getBoundingClientRect();
+    return {
+      rect: { x: rect.left, y: rect.top, width: rect.width, height: rect.height },
+      ...lastPick.details,
+    };
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+      capabilities: PICK_CAPABILITIES,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_PICK") {
+      const element = resolvePickTarget(event.data.x, event.data.y);
+      postToTrustedTop({
+        type: "INLINE_EDIT_PICK_RESULT",
+        seq: event.data.seq,
+        target: element ? describePickTarget(element, event.data.fresh === true) : null,
+      });
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_BY") {
+      const { deltaX, deltaY, deltaMode } = event.data;
+      if (!scrollForwarding || !Number.isFinite(deltaX) || !Number.isFinite(deltaY)) return;
+      if (deltaMode !== 0 && deltaMode !== 1 && deltaMode !== 2) return;
+      const lineHeight =
+        parseFloat(getComputedStyle(document.documentElement).lineHeight) || DEFAULT_LINE_HEIGHT;
+      const scaleX = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerWidth : 1;
+      const scaleY = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerHeight : 1;
+      // The selection overlay receives the wheel event instead of this iframe.
+      // Instant scrolling preserves trackpad deltas even on smooth-scroll sites.
+      window.scrollBy({ left: deltaX * scaleX, top: deltaY * scaleY, behavior: "instant" });
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script>
+<style>
+#ml-tools{position:fixed;z-index:10001;left:18px;bottom:18px;font-family:inherit;direction:rtl;color:#edf3ff}
+#ml-open{border:1px solid #6585b9;background:#14243b;color:white;border-radius:999px;padding:12px 18px;font:inherit;box-shadow:0 8px 30px #0006;cursor:pointer}
+#ml-panel{display:none;position:fixed;z-index:10000;inset:0;background:#07101bd9;overflow:auto;padding:24px 12px;align-items:flex-start;justify-content:center}
+#ml-panel.open{display:flex}
+#ml-card{width:min(680px,100%);background:#101d30;color:#eef4ff;border:1px solid #405674;border-radius:20px;padding:20px;box-shadow:0 20px 70px #0009;max-height:calc(100vh - 48px);overflow:auto}
+#ml-card h2{margin:0 0 14px;font-size:22px}#ml-card h3{font-size:17px;margin:18px 0 8px}
+#ml-card p{line-height:1.9;color:#c5d1e3}#ml-card input,#ml-card select{width:100%;box-sizing:border-box;padding:11px;border-radius:10px;border:1px solid #536987;background:#0a1423;color:inherit;font:inherit;margin:5px 0 10px}
+#ml-card button{font:inherit;cursor:pointer;border:1px solid #58739a;border-radius:10px;background:#203b5e;color:white;padding:10px 14px;margin:4px}
+#ml-card button.primary{background:#176b80;border-color:#258da4}#ml-card .ml-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}#ml-card .ml-row>*{flex:1}
+#ml-card .ml-note{background:#172b43;border-radius:12px;padding:12px;margin:10px 0;overflow-wrap:anywhere}
+#ml-card .ml-muted{font-size:13px;color:#aabbd2}#ml-card .ml-progress{border-bottom:1px solid #31455f;padding:9px 0;display:flex;justify-content:space-between;gap:12px}
+#ml-card a{color:#8fd9f1}#ml-close{float:left}
+body.ml-light{background:#f4f7fb!important;color:#182338!important}body.ml-light .top,body.ml-light section,body.ml-light footer{color:inherit}
+body.ml-light #ml-open{background:#fff;color:#182338;border-color:#aab8ca}body.ml-light #ml-card{background:#fff;color:#182338;border-color:#c6d1df}body.ml-light #ml-card p{color:#45536a}body.ml-light #ml-card input,body.ml-light #ml-card select{background:#f6f8fc;color:#182338;border-color:#c6d1df}body.ml-light #ml-card .ml-note{background:#eef3fa}body.ml-light #ml-card .ml-progress{border-color:#dce4ef}
+@media(max-width:520px){#ml-tools{left:10px;bottom:10px}#ml-card{padding:15px}}
+</style>
+<div id="ml-tools"><button id="ml-open" type="button">پنل دانش‌آموز و والدین</button></div>
+<div id="ml-panel" role="dialog" aria-modal="true" aria-label="پنل دانش‌آموز و والدین"><div id="ml-card">
+<button id="ml-close" type="button">بستن ✕</button><h2>همراه یادگیری ریاضی</h2>
+<div class="ml-row"><button id="ml-theme" type="button">حالت روشن / تاریک</button><span class="ml-muted">تنظیم ظاهر فقط روی همین دستگاه ذخیره می‌شود.</span></div>
+<h3>اتصال حساب دانش‌آموز</h3><p>برای ساخت کد اختصاصی، نام و پایه را وارد کنید. کد والد فقط یک‌بار نمایش داده می‌شود؛ آن را در جای امن نگه دارید.</p>
+<label>نام دانش‌آموز<input id="ml-name" maxlength="80" placeholder="مثلاً سارا"></label>
+<label>پایه<select id="ml-grade"><option value="7">هفتم</option><option value="8">هشتم</option><option value="9">نهم</option></select></label>
+<div class="ml-row"><button class="primary" id="ml-register" type="button">ساخت حساب و همگام‌سازی</button><button id="ml-sync" type="button">همگام‌سازی پیشرفت</button></div>
+<div id="ml-student-result" class="ml-note" hidden></div>
+<h3>گزارش والدین</h3><p>کد والد دانش‌آموز را وارد کنید تا فقط گزارش همان حساب نمایش داده شود.</p>
+<label>کد والد<input id="ml-parent-code" autocomplete="off" placeholder="کد اختصاصی والد"></label><button class="primary" id="ml-report" type="button">نمایش گزارش</button>
+<div id="ml-report-result"></div><p class="ml-muted">اطلاعات گزارش از پایگاه دادهٔ اختصاصی این سایت دریافت می‌شود. برای حفظ امنیت، جداول مستقیماً از مرورگر قابل خواندن نیستند.</p>
+</div></div>
+<script>
+(()=>{
+ const API='https://fzgnnwcfgwrkwwapuxio.supabase.co/functions/v1/mathlab-parent';
+ const $=id=>document.getElementById(id), KEY='mathLabProgressV1', TOKEN='mathLabStudentTokenV1', THEME='mathLabThemeV1';
+ const panel=$('ml-panel'); $('ml-open').onclick=()=>panel.classList.add('open'); $('ml-close').onclick=()=>panel.classList.remove('open'); panel.addEventListener('click',e=>{if(e.target===panel)panel.classList.remove('open')});
+ const setTheme=()=>{document.body.classList.toggle('ml-light',localStorage.getItem(THEME)==='light')}; setTheme(); $('ml-theme').onclick=()=>{localStorage.setItem(THEME,document.body.classList.contains('ml-light')?'dark':'light');setTheme()};
+ async function call(payload){const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const d=await r.json();if(!r.ok)throw new Error(d.error||'خطا در ارتباط با سرویس');return d}
+ function progressRows(){let ids=[];try{ids=JSON.parse(localStorage.getItem(KEY)||'[]')}catch{};return [...new Set(Array.isArray(ids)?ids:[])].map(id=>({lesson_id:String(id),completed:true,attempts:0,correct_answers:0,incorrect_answers:0,score_percent:null,details:{source:'local_completion'}}))}
+ async function sync(){const token=localStorage.getItem(TOKEN);if(!token)throw new Error('ابتدا حساب دانش‌آموز را بسازید.');const rows=progressRows();const d=await call({action:'sync_progress',student_token:token,progress:rows});return d.synced}
+ $('ml-register').onclick=async()=>{const b=$('ml-register');b.disabled=true;try{if(localStorage.getItem(TOKEN))throw new Error('این مرورگر قبلاً به یک حساب دانش‌آموز متصل شده است. برای جلوگیری از جایگزینی حساب، ابتدا از همان حساب استفاده کنید.');const d=await call({action:'register_student',name:$('ml-name').value,grade:$('ml-grade').value});localStorage.setItem(TOKEN,d.student_token);const n=await sync();$('ml-student-result').hidden=false;$('ml-student-result').innerHTML='<strong>حساب ساخته شد.</strong><p>کد والد: <b dir="ltr">'+d.parent_code+'</b></p><p>نام: '+escapeHtml(d.student.display_name)+' — پایه '+d.student.grade+'</p><p>درس‌های تکمیل‌شدهٔ همگام‌شده: '+n+'</p><p class="ml-muted">کد والد را همین حالا یادداشت کنید؛ امکان بازیابی خودکار آن وجود ندارد.</p><button id="ml-copy-code" type="button">کپی کد والد</button>';$('ml-copy-code').onclick=()=>navigator.clipboard?.writeText(d.parent_code)}catch(e){alert(e.message)}finally{b.disabled=false}};
+ $('ml-sync').onclick=async()=>{try{const n=await sync();alert(n+' مورد پیشرفت همگام شد.')}catch(e){alert(e.message)}};
+ function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+ $('ml-report').onclick=async()=>{const out=$('ml-report-result');out.innerHTML='<p>در حال دریافت گزارش…</p>';try{const d=await call({action:'parent_report',parent_code:$('ml-parent-code').value});const rows=d.progress||[];const done=rows.filter(x=>x.completed).length;const scores=rows.filter(x=>x.score_percent!==null&&x.score_percent!==undefined);const avg=scores.length?scores.reduce((a,x)=>a+Number(x.score_percent),0)/scores.length:null;out.innerHTML='<div class="ml-note"><strong>'+escapeHtml(d.student.display_name)+'</strong> — پایه '+d.student.grade+'<p>درس‌های ثبت‌شده: '+rows.length+' | تکمیل‌شده: '+done+(avg===null?'':' | میانگین نمره: '+avg.toFixed(1)+'٪')+'</p></div>'+(rows.length?rows.map(x=>'<div class="ml-progress"><span dir="ltr">'+escapeHtml(x.lesson_id)+'</span><span>'+(x.completed?'تکمیل‌شده':'در حال یادگیری')+(x.score_percent==null?'':' · '+x.score_percent+'٪')+'</span></div>').join(''):'<p>هنوز پیشرفتی ثبت نشده است. دانش‌آموز باید حسابش را به این سایت متصل و پیشرفت را همگام‌سازی کند.</p>')+(scores.some(x=>Number(x.score_percent)<60)?'<div class="ml-note">نیاز به مرور: درس‌هایی با نمره کمتر از ۶۰٪ مشخص شده‌اند. دادهٔ فعلی سایت فقط تکمیل درس را ثبت می‌کند؛ برای تشخیص دقیق ضعف مفهومی باید پاسخ‌ها و تلاش‌ها نیز از داخل تمرین‌ها ثبت شوند.</div>':'<p class="ml-muted">برای تشخیص نقاط ضعف واقعی، لازم است نمره و پاسخ‌های هر تمرین نیز به‌صورت ساختاریافته ثبت شوند.</p>')}catch(e){out.innerHTML='<p>'+escapeHtml(e.message)+'</p>'}};
+ // When a student token exists, offer sync without changing the original lesson UI.
+})();
+</script>
+
+</body></html>
